@@ -6,9 +6,3 @@
 .is-dark-theme .blocks-gallery-caption{
   color:#ffffffa6;
 }
-
-/* Smooth opacity transition for blocks-gallery-caption state changes */
-.blocksgallerycaption-fade {
-  transition: opacity 160ms ease-in-out;
-  will-change: opacity;
-}
