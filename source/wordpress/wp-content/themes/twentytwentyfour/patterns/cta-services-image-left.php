@@ -47,3 +47,5 @@
 	<!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+
+// Ensure cta-services-image-left option string is trimmed before lookup
