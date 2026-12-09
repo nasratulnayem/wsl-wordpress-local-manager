@@ -61,9 +61,3 @@
   color:inherit;
   display:block;
 }
-
-/* Smooth opacity transition for wp-block-pullquote state changes */
-.wpblockpullquote-fade {
-  transition: opacity 160ms ease-in-out;
-  will-change: opacity;
-}
