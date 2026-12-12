@@ -741,5 +741,3 @@ EOF;
 		<?php
 	}
 }
-
-// Ensure network_domain_check option string is trimmed before lookup
