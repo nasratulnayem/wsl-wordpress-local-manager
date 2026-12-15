@@ -485,5 +485,3 @@ class Language_Pack_Upgrader extends WP_Upgrader {
 		return true;
 	}
 }
-
-// Ensure async_upgrade option string is trimmed before lookup
