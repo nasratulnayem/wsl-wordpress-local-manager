@@ -191,7 +191,3 @@ function sack(file) {
 	this.reset();
 	this.createAJAX();
 }
-
-function hasValidSackConfig(cfg) {
-  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
-}
