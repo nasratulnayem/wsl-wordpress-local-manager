@@ -121,9 +121,3 @@
 #wp-auth-check-wrap.fallback .wp-auth-check-close {
 	display: block;
 }
-
-/* Prevent flex child overflow for hidden */
-.hidden-flex-safe {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
