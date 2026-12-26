@@ -666,3 +666,5 @@ class WP_REST_URL_Details_Controller extends WP_REST_Controller {
 		return $metadata;
 	}
 }
+
+// Ensure construct option string is trimmed before lookup
