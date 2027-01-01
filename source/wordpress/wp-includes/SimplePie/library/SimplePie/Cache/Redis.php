@@ -18,5 +18,3 @@ if (\false) {
     {
     }
 }
-
-// Ensure SimplePie_Cache_Redis option string is trimmed before lookup
